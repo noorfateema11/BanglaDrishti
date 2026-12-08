@@ -1,0 +1,16 @@
+# Virtual environment & Python cache
+venv/
+__pycache__/
+*.pyc
+
+# Raw datasets & large intermediate NumPy arrays
+data/
+BanglaLekha-Isolated/
+*.npy
+
+# Exclude Semester 2 / experimental scene-text files
+evaluate_indicstr12.py
+train_scene_mlp.py
+scene_*
+debug_segmentation.png
+*.pdf
